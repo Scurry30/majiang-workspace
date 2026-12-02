@@ -1,0 +1,1304 @@
+[
+ {
+  "tag": "core",
+  "file": "majiang-core/lib/game.js",
+  "line": 228,
+  "lits": [
+   "途中流局あり"
+  ],
+  "text": "this._fengpai  = this._rule['途中流局あり'];"
+ },
+ {
+  "tag": "core",
+  "file": "majiang-core/lib/game.js",
+  "line": 315,
+  "lits": [
+   "一発あり"
+  ],
+  "text": "this._yifa[model.lunban]  = this._rule['一発あり'];"
+ },
+ {
+  "tag": "core",
+  "file": "majiang-core/lib/game.js",
+  "line": 408,
+  "lits": [
+   "カンドラ後乗せ"
+  ],
+  "text": "if (! this._rule['カンドラ後乗せ'] ||"
+ },
+ {
+  "tag": "core",
+  "file": "majiang-core/lib/game.js",
+  "line": 425,
+  "lits": [
+   "カンドラあり"
+  ],
+  "text": "if (! this._rule['カンドラあり']) return;"
+ },
+ {
+  "tag": "core",
+  "file": "majiang-core/lib/game.js",
+  "line": 531,
+  "lits": [
+   "ノーテン宣言あり"
+  ],
+  "text": "if (this._rule['ノーテン宣言あり'] && ! shoupai[l]"
+ },
+ {
+  "tag": "core",
+  "file": "majiang-core/lib/game.js",
+  "line": 533,
+  "lits": [
+   "ノーテン罰あり"
+  ],
+  "text": "if (! this._rule['ノーテン罰あり']"
+ },
+ {
+  "tag": "core",
+  "file": "majiang-core/lib/game.js",
+  "line": 551,
+  "lits": [
+   "流し満貫あり"
+  ],
+  "text": "if (this._rule['流し満貫あり']) {"
+ },
+ {
+  "tag": "core",
+  "file": "majiang-core/lib/game.js",
+  "line": 574,
+  "lits": [
+   "ノーテン罰あり"
+  ],
+  "text": "if (this._rule['ノーテン罰あり']"
+ },
+ {
+  "tag": "core",
+  "file": "majiang-core/lib/game.js",
+  "line": 626,
+  "lits": [
+   "トビ終了あり"
+  ],
+  "text": "if (defen[id] < 0 && this._rule['トビ終了あり'])    jieju = true;"
+ },
+ {
+  "tag": "core",
+  "file": "majiang-core/lib/game.js",
+  "line": 646,
+  "lits": [
+   "オーラス止めあり"
+  ],
+  "text": "if (this._rule['オーラス止めあり'] && guanjun == model.player_id[0]"
+ },
+ {
+  "tag": "core",
+  "file": "majiang-core/lib/game.js",
+  "line": 785,
+  "lits": [
+   "途中流局あり"
+  ],
+  "text": "&& this._rule['途中流局あり'])"
+ },
+ {
+  "tag": "core",
+  "file": "majiang-core/lib/game.js",
+  "line": 800,
+  "lits": [
+   "途中流局あり"
+  ],
+  "text": "if (Math.max(...this._n_gang) < 4 && this._rule['途中流局あり']) {"
+ },
+ {
+  "tag": "core",
+  "file": "majiang-core/lib/game.js",
+  "line": 1000,
+  "lits": [
+   "喰い替え許可レベル"
+  ],
+  "text": "if (rule['喰い替え許可レベル'] == 0) return shoupai.get_dapai(true);"
+ },
+ {
+  "tag": "core",
+  "file": "majiang-core/lib/game.js",
+  "line": 1001,
+  "lits": [
+   "喰い替え許可レベル"
+  ],
+  "text": "if (rule['喰い替え許可レベル'] == 1"
+ },
+ {
+  "tag": "core",
+  "file": "majiang-core/lib/game.js",
+  "line": 1014,
+  "lits": [
+   "喰い替え許可レベル"
+  ],
+  "text": "let mianzi = shoupai.get_chi_mianzi(p, rule['喰い替え許可レベル'] == 0);"
+ },
+ {
+  "tag": "core",
+  "file": "majiang-core/lib/game.js",
+  "line": 1016,
+  "lits": [
+   "喰い替え許可レベル"
+  ],
+  "text": "if (rule['喰い替え許可レベル'] == 1"
+ },
+ {
+  "tag": "core",
+  "file": "majiang-core/lib/game.js",
+  "line": 1035,
+  "lits": [
+   "リーチ後暗槓許可レベル"
+  ],
+  "text": "if (rule['リーチ後暗槓許可レベル'] == 0) return [];"
+ },
+ {
+  "tag": "core",
+  "file": "majiang-core/lib/game.js",
+  "line": 1036,
+  "lits": [
+   "リーチ後暗槓許可レベル"
+  ],
+  "text": "else if (rule['リーチ後暗槓許可レベル'] == 1) {"
+ },
+ {
+  "tag": "core",
+  "file": "majiang-core/lib/game.js",
+  "line": 1067,
+  "lits": [
+   "ツモ番なしリーチあり"
+  ],
+  "text": "if (! rule['ツモ番なしリーチあり'] && paishu < 4) return false;"
+ },
+ {
+  "tag": "core",
+  "file": "majiang-core/lib/game.js",
+  "line": 1068,
+  "lits": [
+   "トビ終了あり"
+  ],
+  "text": "if (rule['トビ終了あり'] && defen < 1000)         return false;"
+ },
+ {
+  "tag": "core",
+  "file": "majiang-core/lib/game.js",
+  "line": 1117,
+  "lits": [
+   "途中流局あり"
+  ],
+  "text": "if (! rule['途中流局あり']) return false;"
+ },
+ {
+  "tag": "core",
+  "file": "majiang-core/lib/game.js",
+  "line": 1133,
+  "lits": [
+   "ノーテン宣言あり"
+  ],
+  "text": "if (! rule['ノーテン宣言あり']) return false;"
+ },
+ {
+  "tag": "core",
+  "file": "majiang-core/lib/hule.js",
+  "line": 260,
+  "lits": [
+   "連風牌は2符"
+  ],
+  "text": "fu = rule['連風牌は2符'] && fu > 2 ? 2 : fu;"
+ },
+ {
+  "tag": "core",
+  "file": "majiang-core/lib/hule.js",
+  "line": 344,
+  "lits": [
+   "クイタンあり"
+  ],
+  "text": "if (rule['クイタンあり'] || hudi.menqian)"
+ },
+ {
+  "tag": "core",
+  "file": "majiang-core/lib/hule.js",
+  "line": 523,
+  "lits": [
+   "ダブル役満あり"
+  ],
+  "text": "if (! rule['ダブル役満あり']) hupai.fanshu = '*';"
+ },
+ {
+  "tag": "core",
+  "file": "majiang-core/lib/hule.js",
+  "line": 524,
+  "lits": [
+   "役満パオあり"
+  ],
+  "text": "if (! rule['役満パオあり']) delete hupai.baojia;"
+ },
+ {
+  "tag": "core",
+  "file": "majiang-core/lib/hule.js",
+  "line": 607,
+  "lits": [
+   "役満の複合あり"
+  ],
+  "text": "damanguan = ! param.rule['役満の複合あり'] ? 1"
+ },
+ {
+  "tag": "core",
+  "file": "majiang-core/lib/hule.js",
+  "line": 619,
+  "lits": [
+   "数え役満あり"
+  ],
+  "text": "base   = (fanshu >= 13 && param.rule['数え役満あり'])"
+ },
+ {
+  "tag": "core",
+  "file": "majiang-core/lib/hule.js",
+  "line": 624,
+  "lits": [
+   "切り上げ満貫あり"
+  ],
+  "text": ": param.rule['切り上げ満貫あり'] && fu << (2 + fanshu) == 1920"
+ },
+ {
+  "tag": "core",
+  "file": "majiang-core/lib/rule.js",
+  "line": 12,
+  "lits": [
+   "連風牌は2符"
+  ],
+  "text": "'連風牌は2符': false,"
+ },
+ {
+  "tag": "core",
+  "file": "majiang-core/lib/rule.js",
+  "line": 14,
+  "lits": [],
+  "text": "/* 赤牌有無/食断など */"
+ },
+ {
+  "tag": "core",
+  "file": "majiang-core/lib/rule.js",
+  "line": 16,
+  "lits": [
+   "クイタンあり"
+  ],
+  "text": "'クイタンあり': true,"
+ },
+ {
+  "tag": "core",
+  "file": "majiang-core/lib/rule.js",
+  "line": 17,
+  "lits": [
+   "喰い替え許可レベル"
+  ],
+  "text": "'喰い替え許可レベル': 0,"
+ },
+ {
+  "tag": "core",
+  "file": "majiang-core/lib/rule.js",
+  "line": 23,
+  "lits": [
+   "途中流局あり"
+  ],
+  "text": "'途中流局あり':     true,"
+ },
+ {
+  "tag": "core",
+  "file": "majiang-core/lib/rule.js",
+  "line": 24,
+  "lits": [
+   "流し満貫あり"
+  ],
+  "text": "'流し満貫あり':     true,"
+ },
+ {
+  "tag": "core",
+  "file": "majiang-core/lib/rule.js",
+  "line": 25,
+  "lits": [
+   "ノーテン宣言あり"
+  ],
+  "text": "'ノーテン宣言あり': false,"
+ },
+ {
+  "tag": "core",
+  "file": "majiang-core/lib/rule.js",
+  "line": 26,
+  "lits": [
+   "ノーテン罰あり"
+  ],
+  "text": "'ノーテン罰あり':   true,"
+ },
+ {
+  "tag": "core",
+  "file": "majiang-core/lib/rule.js",
+  "line": 31,
+  "lits": [
+   "トビ終了あり"
+  ],
+  "text": "'トビ終了あり':     true,"
+ },
+ {
+  "tag": "core",
+  "file": "majiang-core/lib/rule.js",
+  "line": 32,
+  "lits": [
+   "オーラス止めあり"
+  ],
+  "text": "'オーラス止めあり': true,"
+ },
+ {
+  "tag": "core",
+  "file": "majiang-core/lib/rule.js",
+  "line": 37,
+  "lits": [
+   "一発あり"
+  ],
+  "text": "'一発あり':         true,"
+ },
+ {
+  "tag": "core",
+  "file": "majiang-core/lib/rule.js",
+  "line": 38,
+  "lits": [
+   "裏ドラあり"
+  ],
+  "text": "'裏ドラあり':       true,"
+ },
+ {
+  "tag": "core",
+  "file": "majiang-core/lib/rule.js",
+  "line": 39,
+  "lits": [
+   "カンドラあり"
+  ],
+  "text": "'カンドラあり':     true,"
+ },
+ {
+  "tag": "core",
+  "file": "majiang-core/lib/rule.js",
+  "line": 40,
+  "lits": [
+   "カン裏あり"
+  ],
+  "text": "'カン裏あり':       true,"
+ },
+ {
+  "tag": "core",
+  "file": "majiang-core/lib/rule.js",
+  "line": 41,
+  "lits": [
+   "カンドラ後乗せ"
+  ],
+  "text": "'カンドラ後乗せ':   true,"
+ },
+ {
+  "tag": "core",
+  "file": "majiang-core/lib/rule.js",
+  "line": 42,
+  "lits": [
+   "ツモ番なしリーチあり"
+  ],
+  "text": "'ツモ番なしリーチあり':   false,"
+ },
+ {
+  "tag": "core",
+  "file": "majiang-core/lib/rule.js",
+  "line": 43,
+  "lits": [
+   "リーチ後暗槓許可レベル"
+  ],
+  "text": "'リーチ後暗槓許可レベル': 2,"
+ },
+ {
+  "tag": "core",
+  "file": "majiang-core/lib/rule.js",
+  "line": 44,
+  "lits": [],
+  "text": "// 0: 暗槓不可, 1: 牌姿の変わる暗槓不可, 2： 待ちの変わる暗槓不可"
+ },
+ {
+  "tag": "core",
+  "file": "majiang-core/lib/rule.js",
+  "line": 47,
+  "lits": [
+   "役満の複合あり"
+  ],
+  "text": "'役満の複合あり':   true,"
+ },
+ {
+  "tag": "core",
+  "file": "majiang-core/lib/rule.js",
+  "line": 48,
+  "lits": [
+   "ダブル役満あり"
+  ],
+  "text": "'ダブル役満あり':   true,"
+ },
+ {
+  "tag": "core",
+  "file": "majiang-core/lib/rule.js",
+  "line": 49,
+  "lits": [
+   "数え役満あり"
+  ],
+  "text": "'数え役満あり':     true,"
+ },
+ {
+  "tag": "core",
+  "file": "majiang-core/lib/rule.js",
+  "line": 50,
+  "lits": [
+   "役満パオあり"
+  ],
+  "text": "'役満パオあり':     true,"
+ },
+ {
+  "tag": "core",
+  "file": "majiang-core/lib/rule.js",
+  "line": 51,
+  "lits": [
+   "切り上げ満貫あり"
+  ],
+  "text": "'切り上げ満貫あり': false,"
+ },
+ {
+  "tag": "core",
+  "file": "majiang-core/lib/shan.js",
+  "line": 38,
+  "lits": [
+   "裏ドラあり"
+  ],
+  "text": "this._fubaopai   = rule['裏ドラあり'] ? [this._pai[9]] : null;"
+ },
+ {
+  "tag": "core",
+  "file": "majiang-core/lib/shan.js",
+  "line": 55,
+  "lits": [
+   "カンドラあり"
+  ],
+  "text": "this._weikaigang = this._rule['カンドラあり'];"
+ },
+ {
+  "tag": "core",
+  "file": "majiang-core/lib/shan.js",
+  "line": 64,
+  "lits": [
+   "カン裏あり"
+  ],
+  "text": "if (this._fubaopai && this._rule['カン裏あり'])"
+ },
+ {
+  "tag": "ai",
+  "file": "majiang-ai/lib/player.js",
+  "line": 428,
+  "lits": [
+   "クイタンあり"
+  ],
+  "text": "if (! rule['クイタンあり'] && ! shoupai.menqian) return Infinity;"
+ },
+ {
+  "tag": "ui",
+  "file": "majiang-ui/lib/editor.js",
+  "line": 279,
+  "lits": [
+   "数え役満あり"
+  ],
+  "text": "base = (hule.fanshu >= 13 && rule['数え役満あり'])"
+ },
+ {
+  "tag": "ui",
+  "file": "majiang-ui/lib/editor.js",
+  "line": 284,
+  "lits": [
+   "切り上げ満貫あり"
+  ],
+  "text": ": rule['切り上げ満貫あり'] && hule.fu << (2 + hule.fanshu) == 1920"
+ },
+ {
+  "tag": "ui",
+  "file": "majiang-ui/lib/editor.js",
+  "line": 1309,
+  "lits": [
+   "流し満貫あり"
+  ],
+  "text": "if (this._rule['流し満貫あり']) {"
+ },
+ {
+  "tag": "ui",
+  "file": "majiang-ui/lib/editor.js",
+  "line": 1332,
+  "lits": [
+   "途中流局あり"
+  ],
+  "text": "if (Majiang.Game.allow_pingju(Majiang.rule({'途中流局あり':true}),"
+ },
+ {
+  "tag": "app-js",
+  "file": "Majiang/src/js/conf/rule.json",
+  "line": 2,
+  "lits": [
+   "連風牌は2符",
+   "クイタンあり",
+   "喰い替え許可レベル",
+   "途中流局あり",
+   "流し満貫あり",
+   "ノーテン宣言あり",
+   "ノーテン罰あり",
+   "トビ終了あり",
+   "オーラス止めあり",
+   "一発あり",
+   "裏ドラあり",
+   "カンドラあり",
+   "カン裏あり",
+   "カンドラ後乗せ",
+   "ツモ番なしリーチあり",
+   "リーチ後暗槓許可レベル",
+   "ダブル役満あり",
+   "役満の複合あり",
+   "数え役満あり",
+   "役満パオあり",
+   "切り上げ満貫あり"
+  ],
+  "text": "\"M联赛规则\": {\"配給原点\":25000,\"順位点\":[\"+30.0\",\"+10.0\",\"-10.0\",\"-30.0\"],\"赤牌\":{\"m\":1,\"p\":1,\"s\":1},\"連風牌は2符\":true,\"クイタンあり\":true,\"喰い替え許可レベル\":0,\"場数\":2,\"途中"
+ },
+ {
+  "tag": "app-js",
+  "file": "Majiang/src/js/conf/rule.json",
+  "line": 3,
+  "lits": [
+   "連風牌は2符",
+   "クイタンあり",
+   "喰い替え許可レベル",
+   "途中流局あり",
+   "流し満貫あり",
+   "ノーテン宣言あり",
+   "ノーテン罰あり",
+   "トビ終了あり",
+   "オーラス止めあり",
+   "一発あり",
+   "裏ドラあり",
+   "カンドラあり",
+   "カン裏あり",
+   "カンドラ後乗せ",
+   "ツモ番なしリーチあり",
+   "リーチ後暗槓許可レベル",
+   "ダブル役満あり",
+   "役満の複合あり",
+   "数え役満あり",
+   "役満パオあり",
+   "切り上げ満貫あり"
+  ],
+  "text": "\"经典规则\":{\"配給原点\":30000,\"順位点\":[\"+12.0\",\"+4.0\",\"-4.0\",\"-12.0\"],\"赤牌\":{\"m\":0,\"p\":0,\"s\":0},\"連風牌は2符\":false,\"クイタンあり\":true,\"喰い替え許可レベル\":2,\"場数\":2,\"途中流局あ"
+ },
+ {
+  "tag": "app-js",
+  "file": "Majiang/src/js/hule.js",
+  "line": 102,
+  "lits": [
+   "一発あり"
+  ],
+  "text": "if (! rule['一発あり']) {"
+ },
+ {
+  "tag": "app-js",
+  "file": "Majiang/src/js/hule.js",
+  "line": 105,
+  "lits": [
+   "カンドラあり"
+  ],
+  "text": "if (! rule['カンドラあり']) {"
+ },
+ {
+  "tag": "app-js",
+  "file": "Majiang/src/js/hule.js",
+  "line": 109,
+  "lits": [
+   "カン裏あり"
+  ],
+  "text": "if (! rule['カン裏あり']) {"
+ },
+ {
+  "tag": "app-js",
+  "file": "Majiang/src/js/hule.js",
+  "line": 112,
+  "lits": [
+   "裏ドラあり"
+  ],
+  "text": "if (! rule['裏ドラあり']) {"
+ },
+ {
+  "tag": "app-js",
+  "file": "Majiang/src/js/rule.js",
+  "line": 20,
+  "lits": [
+   "input[name=\"順位点四捨五入あり\"]"
+  ],
+  "text": "$('input[name=\"順位点四捨五入あり\"]').val([value]);"
+ },
+ {
+  "tag": "app-js",
+  "file": "Majiang/src/js/rule.js",
+  "line": 98,
+  "lits": [
+   "input[name=\"順位点四捨五入あり\"]"
+  ],
+  "text": "let round = $('input[name=\"順位点四捨五入あり\"]').prop('checked');"
+ },
+ {
+  "tag": "app-js",
+  "file": "Majiang/src/js/rule.js",
+  "line": 109,
+  "lits": [
+   "input[name=\"裏ドラあり\"]:checked"
+  ],
+  "text": "if (+ $('input[name=\"裏ドラあり\"]:checked').val()"
+ },
+ {
+  "tag": "app-js",
+  "file": "Majiang/src/js/rule.js",
+  "line": 110,
+  "lits": [
+   "input[name=\"カンドラあり\"]:checked"
+  ],
+  "text": "&& + $('input[name=\"カンドラあり\"]:checked').val())"
+ },
+ {
+  "tag": "app-js",
+  "file": "Majiang/src/js/rule.js",
+  "line": 112,
+  "lits": [
+   "input[name=\"カン裏あり\"]"
+  ],
+  "text": "$('input[name=\"カン裏あり\"]').prop('disabled', false);"
+ },
+ {
+  "tag": "app-js",
+  "file": "Majiang/src/js/rule.js",
+  "line": 115,
+  "lits": [
+   "input[name=\"カン裏あり\"]"
+  ],
+  "text": "$('input[name=\"カン裏あり\"]').prop('disabled', true).val([0]);"
+ },
+ {
+  "tag": "app-js",
+  "file": "Majiang/src/js/rule.js",
+  "line": 118,
+  "lits": [
+   "input[name=\"カンドラあり\"]:checked"
+  ],
+  "text": "if (+ $('input[name=\"カンドラあり\"]:checked').val()) {"
+ },
+ {
+  "tag": "app-js",
+  "file": "Majiang/src/js/rule.js",
+  "line": 119,
+  "lits": [
+   "input[name=\"カンドラ後乗せ\"]"
+  ],
+  "text": "$('input[name=\"カンドラ後乗せ\"]').prop('disabled', false);"
+ },
+ {
+  "tag": "app-js",
+  "file": "Majiang/src/js/rule.js",
+  "line": 122,
+  "lits": [
+   "input[name=\"カンドラ後乗せ\"]"
+  ],
+  "text": "$('input[name=\"カンドラ後乗せ\"]').prop('disabled', true)"
+ },
+ {
+  "tag": "app-js",
+  "file": "Majiang/src/js/rule.js",
+  "line": 128,
+  "lits": [
+   "input[name=\"役満の複合あり\"]:checked"
+  ],
+  "text": "if (+ $('input[name=\"役満の複合あり\"]:checked').val()) {"
+ },
+ {
+  "tag": "app-js",
+  "file": "Majiang/src/js/rule.js",
+  "line": 129,
+  "lits": [
+   "input[name=\"ダブル役満あり\"]"
+  ],
+  "text": "$('input[name=\"ダブル役満あり\"]').prop('disabled', false);"
+ },
+ {
+  "tag": "app-js",
+  "file": "Majiang/src/js/rule.js",
+  "line": 132,
+  "lits": [
+   "input[name=\"ダブル役満あり\"]"
+  ],
+  "text": "$('input[name=\"ダブル役満あり\"]').prop('disabled', true).val([0]);"
+ },
+ {
+  "tag": "app-js",
+  "file": "Majiang/src/js/rule.js",
+  "line": 147,
+  "lits": [
+   "select[name=\"プリセット\"]"
+  ],
+  "text": "$('select[name=\"プリセット\"]').append($('<option>').val(key).text(key));"
+ },
+ {
+  "tag": "app-js",
+  "file": "Majiang/src/js/rule.js",
+  "line": 150,
+  "lits": [
+   "select[name=\"プリセット\"]"
+  ],
+  "text": "$('select[name=\"プリセット\"]').append($('<option>')"
+ },
+ {
+  "tag": "app-js",
+  "file": "Majiang/src/js/rule.js",
+  "line": 152,
+  "lits": [
+   "select[name=\"プリセット\"]"
+  ],
+  "text": "$('select[name=\"プリセット\"]').val('-');"
+ },
+ {
+  "tag": "app-js",
+  "file": "Majiang/src/js/rule.js",
+  "line": 164,
+  "lits": [
+   "input[name=\"順位点四捨五入あり\"]"
+  ],
+  "text": "$('input[name=\"順位点四捨五入あり\"]').on('change', repair_point);"
+ },
+ {
+  "tag": "app-js",
+  "file": "Majiang/src/js/rule.js",
+  "line": 169,
+  "lits": [
+   "input[name=\"裏ドラあり\"]"
+  ],
+  "text": "$('input[name=\"裏ドラあり\"]').on('change', repair_gang);"
+ },
+ {
+  "tag": "app-js",
+  "file": "Majiang/src/js/rule.js",
+  "line": 170,
+  "lits": [
+   "input[name=\"カンドラあり\"]"
+  ],
+  "text": "$('input[name=\"カンドラあり\"]').on('change', repair_gang);"
+ },
+ {
+  "tag": "app-js",
+  "file": "Majiang/src/js/rule.js",
+  "line": 171,
+  "lits": [
+   "input[name=\"役満の複合あり\"]"
+  ],
+  "text": "$('input[name=\"役満の複合あり\"]').on('change', repair_damanguan);"
+ },
+ {
+  "tag": "app-js",
+  "file": "Majiang/src/js/rule.js",
+  "line": 173,
+  "lits": [
+   "input[name=\"プリセット\"]"
+  ],
+  "text": "$('input[name=\"プリセット\"]').on('click', ()=>{"
+ },
+ {
+  "tag": "app-js",
+  "file": "Majiang/src/js/rule.js",
+  "line": 174,
+  "lits": [
+   "select[name=\"プリセット\"]"
+  ],
+  "text": "let key = $('select[name=\"プリセット\"]').val();"
+ },
+ {
+  "tag": "app-js",
+  "file": "Majiang/src/js/rule.js",
+  "line": 186,
+  "lits": [
+   "select[name=\"プリセット\"]"
+  ],
+  "text": "$('select[name=\"プリセット\"]').append($('<option>')"
+ },
+ {
+  "tag": "app-js",
+  "file": "Majiang/src/js/rule.js",
+  "line": 192,
+  "lits": [
+   "select[name=\"プリセット\"]"
+  ],
+  "text": "$('select[name=\"プリセット\"]').val('-');"
+ },
+ {
+  "tag": "app-html",
+  "file": "Majiang/src/html/inc/rule.pug",
+  "line": 8,
+  "lits": [
+   "プリセット"
+  ],
+  "text": "select(name=\"プリセット\")"
+ },
+ {
+  "tag": "app-html",
+  "file": "Majiang/src/html/inc/rule.pug",
+  "line": 10,
+  "lits": [
+   "プリセット"
+  ],
+  "text": "input(type=\"button\" name=\"プリセット\" value=\"读取\")"
+ },
+ {
+  "tag": "app-html",
+  "file": "Majiang/src/html/inc/rule.pug",
+  "line": 31,
+  "lits": [
+   "順位点四捨五入あり"
+  ],
+  "text": "input(name=\"順位点四捨五入あり\" type=\"checkbox\" value=\"1\")"
+ },
+ {
+  "tag": "app-html",
+  "file": "Majiang/src/html/inc/rule.pug",
+  "line": 32,
+  "lits": [],
+  "text": "| 积分を四捨五入する"
+ },
+ {
+  "tag": "app-html",
+  "file": "Majiang/src/html/inc/rule.pug",
+  "line": 36,
+  "lits": [
+   "連風牌は2符"
+  ],
+  "text": "input(name=\"連風牌は2符\" type=\"radio\" value=\"1\")"
+ },
+ {
+  "tag": "app-html",
+  "file": "Majiang/src/html/inc/rule.pug",
+  "line": 39,
+  "lits": [
+   "連風牌は2符"
+  ],
+  "text": "input(name=\"連風牌は2符\" type=\"radio\" value=\"0\")"
+ },
+ {
+  "tag": "app-html",
+  "file": "Majiang/src/html/inc/rule.pug",
+  "line": 56,
+  "lits": [
+   "クイタンあり"
+  ],
+  "text": "input(name=\"クイタンあり\" type=\"radio\" value=\"0\")"
+ },
+ {
+  "tag": "app-html",
+  "file": "Majiang/src/html/inc/rule.pug",
+  "line": 59,
+  "lits": [
+   "クイタンあり"
+  ],
+  "text": "input(name=\"クイタンあり\" type=\"radio\" value=\"1\")"
+ },
+ {
+  "tag": "app-html",
+  "file": "Majiang/src/html/inc/rule.pug",
+  "line": 64,
+  "lits": [
+   "喰い替え許可レベル"
+  ],
+  "text": "input(name=\"喰い替え許可レベル\" type=\"radio\" value=\"0\")"
+ },
+ {
+  "tag": "app-html",
+  "file": "Majiang/src/html/inc/rule.pug",
+  "line": 67,
+  "lits": [
+   "喰い替え許可レベル"
+  ],
+  "text": "input(name=\"喰い替え許可レベル\" type=\"radio\" value=\"1\")"
+ },
+ {
+  "tag": "app-html",
+  "file": "Majiang/src/html/inc/rule.pug",
+  "line": 70,
+  "lits": [
+   "喰い替え許可レベル"
+  ],
+  "text": "input(name=\"喰い替え許可レベル\" type=\"radio\" value=\"2\")"
+ },
+ {
+  "tag": "app-html",
+  "file": "Majiang/src/html/inc/rule.pug",
+  "line": 90,
+  "lits": [
+   "途中流局あり"
+  ],
+  "text": "input(name=\"途中流局あり\" type=\"radio\" value=\"0\")"
+ },
+ {
+  "tag": "app-html",
+  "file": "Majiang/src/html/inc/rule.pug",
+  "line": 93,
+  "lits": [
+   "途中流局あり"
+  ],
+  "text": "input(name=\"途中流局あり\" type=\"radio\" value=\"1\")"
+ },
+ {
+  "tag": "app-html",
+  "file": "Majiang/src/html/inc/rule.pug",
+  "line": 98,
+  "lits": [
+   "流し満貫あり"
+  ],
+  "text": "input(name=\"流し満貫あり\" type=\"radio\" value=\"0\")"
+ },
+ {
+  "tag": "app-html",
+  "file": "Majiang/src/html/inc/rule.pug",
+  "line": 101,
+  "lits": [
+   "流し満貫あり"
+  ],
+  "text": "input(name=\"流し満貫あり\" type=\"radio\" value=\"1\")"
+ },
+ {
+  "tag": "app-html",
+  "file": "Majiang/src/html/inc/rule.pug",
+  "line": 106,
+  "lits": [
+   "ノーテン宣言あり"
+  ],
+  "text": "input(name=\"ノーテン宣言あり\" type=\"radio\" value=\"0\")"
+ },
+ {
+  "tag": "app-html",
+  "file": "Majiang/src/html/inc/rule.pug",
+  "line": 109,
+  "lits": [
+   "ノーテン宣言あり"
+  ],
+  "text": "input(name=\"ノーテン宣言あり\" type=\"radio\" value=\"1\")"
+ },
+ {
+  "tag": "app-html",
+  "file": "Majiang/src/html/inc/rule.pug",
+  "line": 114,
+  "lits": [
+   "ノーテン罰あり"
+  ],
+  "text": "input(name=\"ノーテン罰あり\" type=\"radio\" value=\"0\")"
+ },
+ {
+  "tag": "app-html",
+  "file": "Majiang/src/html/inc/rule.pug",
+  "line": 117,
+  "lits": [
+   "ノーテン罰あり"
+  ],
+  "text": "input(name=\"ノーテン罰あり\" type=\"radio\" value=\"1\")"
+ },
+ {
+  "tag": "app-html",
+  "file": "Majiang/src/html/inc/rule.pug",
+  "line": 126,
+  "lits": [],
+  "text": "| 双响有(三家和は流局)"
+ },
+ {
+  "tag": "app-html",
+  "file": "Majiang/src/html/inc/rule.pug",
+  "line": 147,
+  "lits": [
+   "トビ終了あり"
+  ],
+  "text": "input(name=\"トビ終了あり\" type=\"radio\" value=\"0\")"
+ },
+ {
+  "tag": "app-html",
+  "file": "Majiang/src/html/inc/rule.pug",
+  "line": 150,
+  "lits": [
+   "トビ終了あり"
+  ],
+  "text": "input(name=\"トビ終了あり\" type=\"radio\" value=\"1\")"
+ },
+ {
+  "tag": "app-html",
+  "file": "Majiang/src/html/inc/rule.pug",
+  "line": 155,
+  "lits": [
+   "オーラス止めあり"
+  ],
+  "text": "input(name=\"オーラス止めあり\" type=\"radio\" value=\"0\")"
+ },
+ {
+  "tag": "app-html",
+  "file": "Majiang/src/html/inc/rule.pug",
+  "line": 158,
+  "lits": [
+   "オーラス止めあり"
+  ],
+  "text": "input(name=\"オーラス止めあり\" type=\"radio\" value=\"1\")"
+ },
+ {
+  "tag": "app-html",
+  "file": "Majiang/src/html/inc/rule.pug",
+  "line": 178,
+  "lits": [
+   "一発あり"
+  ],
+  "text": "input(name=\"一発あり\" type=\"radio\" value=\"0\")"
+ },
+ {
+  "tag": "app-html",
+  "file": "Majiang/src/html/inc/rule.pug",
+  "line": 181,
+  "lits": [
+   "一発あり"
+  ],
+  "text": "input(name=\"一発あり\" type=\"radio\" value=\"1\")"
+ },
+ {
+  "tag": "app-html",
+  "file": "Majiang/src/html/inc/rule.pug",
+  "line": 186,
+  "lits": [
+   "裏ドラあり"
+  ],
+  "text": "input(name=\"裏ドラあり\" type=\"radio\" value=\"0\")"
+ },
+ {
+  "tag": "app-html",
+  "file": "Majiang/src/html/inc/rule.pug",
+  "line": 189,
+  "lits": [
+   "裏ドラあり"
+  ],
+  "text": "input(name=\"裏ドラあり\" type=\"radio\" value=\"1\")"
+ },
+ {
+  "tag": "app-html",
+  "file": "Majiang/src/html/inc/rule.pug",
+  "line": 194,
+  "lits": [
+   "カンドラあり"
+  ],
+  "text": "input(name=\"カンドラあり\" type=\"radio\" value=\"0\")"
+ },
+ {
+  "tag": "app-html",
+  "file": "Majiang/src/html/inc/rule.pug",
+  "line": 197,
+  "lits": [
+   "カンドラあり"
+  ],
+  "text": "input(name=\"カンドラあり\" type=\"radio\" value=\"1\")"
+ },
+ {
+  "tag": "app-html",
+  "file": "Majiang/src/html/inc/rule.pug",
+  "line": 200,
+  "lits": [
+   "カンドラ後乗せ"
+  ],
+  "text": "input(name=\"カンドラ後乗せ\" type=\"checkbox\" value=\"1\")"
+ },
+ {
+  "tag": "app-html",
+  "file": "Majiang/src/html/inc/rule.pug",
+  "line": 201,
+  "lits": [],
+  "text": "| 後乗せ"
+ },
+ {
+  "tag": "app-html",
+  "file": "Majiang/src/html/inc/rule.pug",
+  "line": 205,
+  "lits": [
+   "カン裏あり"
+  ],
+  "text": "input(name=\"カン裏あり\" type=\"radio\" value=\"0\")"
+ },
+ {
+  "tag": "app-html",
+  "file": "Majiang/src/html/inc/rule.pug",
+  "line": 208,
+  "lits": [
+   "カン裏あり"
+  ],
+  "text": "input(name=\"カン裏あり\" type=\"radio\" value=\"1\")"
+ },
+ {
+  "tag": "app-html",
+  "file": "Majiang/src/html/inc/rule.pug",
+  "line": 213,
+  "lits": [
+   "ツモ番なしリーチあり"
+  ],
+  "text": "input(name=\"ツモ番なしリーチあり\" type=\"radio\" value=\"0\")"
+ },
+ {
+  "tag": "app-html",
+  "file": "Majiang/src/html/inc/rule.pug",
+  "line": 216,
+  "lits": [
+   "ツモ番なしリーチあり"
+  ],
+  "text": "input(name=\"ツモ番なしリーチあり\" type=\"radio\" value=\"1\")"
+ },
+ {
+  "tag": "app-html",
+  "file": "Majiang/src/html/inc/rule.pug",
+  "line": 221,
+  "lits": [
+   "リーチ後暗槓許可レベル"
+  ],
+  "text": "input(name=\"リーチ後暗槓許可レベル\" type=\"radio\" value=\"0\")"
+ },
+ {
+  "tag": "app-html",
+  "file": "Majiang/src/html/inc/rule.pug",
+  "line": 222,
+  "lits": [],
+  "text": "| すべての暗槓不可"
+ },
+ {
+  "tag": "app-html",
+  "file": "Majiang/src/html/inc/rule.pug",
+  "line": 224,
+  "lits": [
+   "リーチ後暗槓許可レベル"
+  ],
+  "text": "input(name=\"リーチ後暗槓許可レベル\" type=\"radio\" value=\"1\")"
+ },
+ {
+  "tag": "app-html",
+  "file": "Majiang/src/html/inc/rule.pug",
+  "line": 225,
+  "lits": [],
+  "text": "| 牌姿の変わる暗槓不可"
+ },
+ {
+  "tag": "app-html",
+  "file": "Majiang/src/html/inc/rule.pug",
+  "line": 227,
+  "lits": [
+   "リーチ後暗槓許可レベル"
+  ],
+  "text": "input(name=\"リーチ後暗槓許可レベル\" type=\"radio\" value=\"2\")"
+ },
+ {
+  "tag": "app-html",
+  "file": "Majiang/src/html/inc/rule.pug",
+  "line": 228,
+  "lits": [],
+  "text": "| 待ちの変わる暗槓不可"
+ },
+ {
+  "tag": "app-html",
+  "file": "Majiang/src/html/inc/rule.pug",
+  "line": 233,
+  "lits": [
+   "役満の複合あり"
+  ],
+  "text": "input(name=\"役満の複合あり\" type=\"radio\" value=\"0\")"
+ },
+ {
+  "tag": "app-html",
+  "file": "Majiang/src/html/inc/rule.pug",
+  "line": 236,
+  "lits": [
+   "役満の複合あり"
+  ],
+  "text": "input(name=\"役満の複合あり\" type=\"radio\" value=\"1\")"
+ },
+ {
+  "tag": "app-html",
+  "file": "Majiang/src/html/inc/rule.pug",
+  "line": 241,
+  "lits": [
+   "ダブル役満あり"
+  ],
+  "text": "input(name=\"ダブル役満あり\" type=\"radio\" value=\"0\")"
+ },
+ {
+  "tag": "app-html",
+  "file": "Majiang/src/html/inc/rule.pug",
+  "line": 244,
+  "lits": [
+   "ダブル役満あり"
+  ],
+  "text": "input(name=\"ダブル役満あり\" type=\"radio\" value=\"1\")"
+ },
+ {
+  "tag": "app-html",
+  "file": "Majiang/src/html/inc/rule.pug",
+  "line": 249,
+  "lits": [
+   "数え役満あり"
+  ],
+  "text": "input(name=\"数え役満あり\" type=\"radio\" value=\"0\")"
+ },
+ {
+  "tag": "app-html",
+  "file": "Majiang/src/html/inc/rule.pug",
+  "line": 252,
+  "lits": [
+   "数え役満あり"
+  ],
+  "text": "input(name=\"数え役満あり\" type=\"radio\" value=\"1\")"
+ },
+ {
+  "tag": "app-html",
+  "file": "Majiang/src/html/inc/rule.pug",
+  "line": 257,
+  "lits": [
+   "役満パオあり"
+  ],
+  "text": "input(name=\"役満パオあり\" type=\"radio\" value=\"0\")"
+ },
+ {
+  "tag": "app-html",
+  "file": "Majiang/src/html/inc/rule.pug",
+  "line": 260,
+  "lits": [
+   "役満パオあり"
+  ],
+  "text": "input(name=\"役満パオあり\" type=\"radio\" value=\"1\")"
+ },
+ {
+  "tag": "app-html",
+  "file": "Majiang/src/html/inc/rule.pug",
+  "line": 265,
+  "lits": [
+   "切り上げ満貫あり"
+  ],
+  "text": "input(name=\"切り上げ満貫あり\" type=\"radio\" value=\"0\")"
+ },
+ {
+  "tag": "app-html",
+  "file": "Majiang/src/html/inc/rule.pug",
+  "line": 268,
+  "lits": [
+   "切り上げ満貫あり"
+  ],
+  "text": "input(name=\"切り上げ満貫あり\" type=\"radio\" value=\"1\")"
+ },
+ {
+  "tag": "app-html",
+  "file": "Majiang/src/html/page/rule.pug",
+  "line": 11,
+  "lits": [
+   "カスタマイズした规则を对局に使用できます"
+  ],
+  "text": "+ogp('电脑麻将: 规则設定', 'カスタマイズした规则を对局に使用できます')"
+ }
+]

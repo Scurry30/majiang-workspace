@@ -1,0 +1,34 @@
+# 本地开发工作区：把電脳麻将主工程和三个子包串起来
+#
+# 为什么需要这个文件：
+#   主工程依赖的 @kobalab/majiang-core / -ai / -ui 在 npm 上只是发布快照。
+#   要能"改子包 → 主工程立刻生效 → 提交回自己的 fork"，就必须让 node_modules
+#   里的这三个包变成指向本地仓库的软链接，而不是 store 里的拷贝。
+#   pnpm 只有在 workspace 里才会做软链接，所以把四个仓库登记为同一个 workspace。
+#
+# 用法：在 C:\学习\麻将 下执行
+#   node <node> <pnpm.mjs> install --shamefully-hoist --store-dir .pnpm-store
+# 然后在 Majiang 下 build（见 C:\学习\麻将\build.ps1）。
+
+packages:
+  - Majiang
+  - majiang-core
+  - majiang-ai
+  - majiang-ui
+  - majiang-wenling
+  - majiang-taizhou
+
+# 允许把 workspace 内的包以软链接方式装进依赖方（pnpm 9+ 默认关闭）
+linkWorkspacePackages: true
+
+# 注意：不要开 shamefullyHoist。它会把所有包摊平成真实目录，
+# 连 workspace 的软链接一起摊掉，改子包就不会生效了。
+# webpack 在严格布局下的定位问题由 C:\学习\麻将\build-majiang.js 自行解决。
+
+# 隐藏的 .pnpm/node_modules 里默认会 hoist 一份 acorn（8.x）。
+# pug 2 → with → acorn-globals 要的是 acorn 4 的 dist/walk，被 hoist 的 8.x
+# 抢答后报 ERR_PACKAGE_PATH_NOT_EXPORTED，pug 直接编译不了。
+# 换 pug 3 是正解（作者在 package.json 里本来就写了这条 override，
+# 但 pnpm 11 不读 package.json 的 overrides，所以一直装的是 pug 2）。
+overrides:
+  pug: ^3.0.4

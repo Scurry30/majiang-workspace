@@ -1,0 +1,21 @@
+# Local-only scratch file (contains absolute paths to this machine)
+_pon.js
+
+# Dependency caches / local tooling
+.pnpm-store/
+.pnpm-home/
+node_modules/
+
+# Sub-repositories - each has its own remote
+Majiang/
+majiang-core/
+majiang-ai/
+majiang-ui/
+majiang-wenling/
+majiang-taizhou/
+
+# Screenshots are local dev artifacts
+screenshots/
+
+# WorkBuddy local data
+.workbuddy/
